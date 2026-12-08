@@ -3,24 +3,24 @@
   "phase": "회피",
   "regime": "침체",
   "momentum_top3": [
+    "XLV",
     "LABU",
-    "SQQQ",
-    "SPXU"
+    "SQQQ"
   ],
   "momentum_scores": {
+    "XLV": 5,
     "LABU": 4,
     "SQQQ": 4,
     "SPXU": 4,
     "BIL": 4,
     "XLP": 4,
-    "XLV": 4,
     "SOXS": 3,
     "TLT": 3,
-    "122630.KS": 3,
     "233740.KS": 3,
+    "SCHP": 2,
+    "122630.KS": 2,
     "FAS": 1,
     "XLE": 1,
-    "SCHP": 1,
     "TQQQ": 0,
     "UPRO": 0,
     "SPXL": 0,
@@ -34,6 +34,6 @@
   "fed_bs_trend": "contracting",
   "pc_level": "unknown",
   "fg_zone": "unknown",
-  "last_vix": 23.5,
-  "last_updated": "2026-12-07T20:30:46.907825+00:00"
+  "last_vix": 23.260000228881836,
+  "last_updated": "2026-12-08T06:59:07.022422+00:00"
 }
