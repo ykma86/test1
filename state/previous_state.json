@@ -5,22 +5,22 @@
   "momentum_top3": [
     "XLV",
     "LABU",
-    "SQQQ"
+    "SPXU"
   ],
   "momentum_scores": {
     "XLV": 5,
     "LABU": 4,
-    "SQQQ": 4,
     "SPXU": 4,
+    "TLT": 4,
     "BIL": 4,
     "XLP": 4,
-    "SOXS": 3,
-    "TLT": 3,
+    "SQQQ": 3,
     "233740.KS": 3,
-    "SCHP": 2,
+    "SOXS": 2,
     "122630.KS": 2,
     "FAS": 1,
     "XLE": 1,
+    "SCHP": 1,
     "TQQQ": 0,
     "UPRO": 0,
     "SPXL": 0,
@@ -34,6 +34,6 @@
   "fed_bs_trend": "contracting",
   "pc_level": "unknown",
   "fg_zone": "unknown",
-  "last_vix": 23.260000228881836,
-  "last_updated": "2026-12-08T08:03:14.593954+00:00"
+  "last_vix": 21.649999618530273,
+  "last_updated": "2026-12-08T19:26:51.827146+00:00"
 }
