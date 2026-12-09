@@ -5,28 +5,28 @@
   "momentum_top3": [
     "LABU",
     "SPXU",
-    "BIL"
+    "TLT"
   ],
   "momentum_scores": {
     "LABU": 4,
     "SPXU": 4,
+    "TLT": 4,
     "BIL": 4,
-    "XLP": 4,
     "XLV": 4,
     "SQQQ": 3,
-    "TLT": 3,
+    "XLP": 3,
     "233740.KS": 3,
     "SOXS": 2,
+    "XLE": 2,
     "122630.KS": 2,
     "FAS": 1,
-    "XLE": 1,
+    "GLD": 1,
     "SCHP": 1,
     "TQQQ": 0,
     "UPRO": 0,
     "SPXL": 0,
     "SOXL": 0,
-    "FNGU": 0,
-    "GLD": 0
+    "FNGU": 0
   },
   "falling_knife_active": false,
   "fx_level": "normal",
@@ -34,6 +34,6 @@
   "fed_bs_trend": "contracting",
   "pc_level": "unknown",
   "fg_zone": "unknown",
-  "last_vix": 21.829999923706055,
-  "last_updated": "2026-12-09T07:31:34.062384+00:00"
+  "last_vix": 21.639999389648438,
+  "last_updated": "2026-12-09T18:41:38.615486+00:00"
 }
