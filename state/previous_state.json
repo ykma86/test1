@@ -1,32 +1,32 @@
 {
-  "threshold_level": 25,
+  "threshold_level": 20,
   "phase": "회피",
   "regime": "침체",
   "momentum_top3": [
     "BIL",
-    "SPXU",
-    "TLT"
+    "TLT",
+    "LABU"
   ],
   "momentum_scores": {
-    "BIL": 5,
-    "SPXU": 4,
+    "BIL": 6,
     "TLT": 4,
-    "XLP": 4,
     "LABU": 3,
     "SQQQ": 3,
+    "SPXU": 3,
+    "XLP": 3,
     "XLV": 3,
-    "SOXS": 2,
-    "XLE": 2,
     "SCHP": 2,
+    "TQQQ": 1,
+    "UPRO": 1,
+    "SPXL": 1,
+    "SOXL": 1,
     "FAS": 1,
+    "FNGU": 1,
+    "SOXS": 1,
     "GLD": 1,
+    "XLE": 1,
     "122630.KS": 1,
-    "233740.KS": 1,
-    "TQQQ": 0,
-    "UPRO": 0,
-    "SPXL": 0,
-    "SOXL": 0,
-    "FNGU": 0
+    "233740.KS": 1
   },
   "falling_knife_active": false,
   "fx_level": "normal",
@@ -34,6 +34,6 @@
   "fed_bs_trend": "contracting",
   "pc_level": "unknown",
   "fg_zone": "unknown",
-  "last_vix": 25.389999389648438,
-  "last_updated": "2026-12-11T11:57:10.115787+00:00"
+  "last_vix": 22.729999542236328,
+  "last_updated": "2026-12-11T19:01:05.358509+00:00"
 }
