@@ -1,5 +1,5 @@
 {
-  "threshold_level": 25,
+  "threshold_level": 20,
   "phase": "회피",
   "regime": "침체",
   "momentum_top3": [
@@ -34,6 +34,6 @@
   "fed_bs_trend": "contracting",
   "pc_level": "unknown",
   "fg_zone": "unknown",
-  "last_vix": 25.399999618530273,
-  "last_updated": "2026-12-16T04:56:41.485025+00:00"
+  "last_vix": 24.239999771118164,
+  "last_updated": "2026-12-16T10:07:03.160670+00:00"
 }
