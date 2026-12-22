@@ -4,15 +4,15 @@
   "regime": "침체",
   "momentum_top3": [
     "BIL",
-    "SCHP",
-    "SPXU"
+    "TLT",
+    "SCHP"
   ],
   "momentum_scores": {
     "BIL": 5,
+    "TLT": 4,
     "SCHP": 4,
     "SPXU": 3,
     "SOXS": 3,
-    "TLT": 3,
     "FAS": 2,
     "FNGU": 2,
     "SQQQ": 2,
@@ -34,6 +34,6 @@
   "fed_bs_trend": "contracting",
   "pc_level": "unknown",
   "fg_zone": "unknown",
-  "last_vix": 17.84000015258789,
-  "last_updated": "2026-12-22T17:23:59.307977+00:00"
+  "last_vix": 17.350000381469727,
+  "last_updated": "2026-12-22T22:45:19.865271+00:00"
 }
