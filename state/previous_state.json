@@ -5,23 +5,23 @@
   "momentum_top3": [
     "BIL",
     "TLT",
-    "SCHP"
+    "LABU"
   ],
   "momentum_scores": {
-    "BIL": 5,
-    "TLT": 4,
-    "SCHP": 4,
-    "SPXU": 3,
-    "SOXS": 3,
+    "BIL": 4,
+    "TLT": 3,
+    "LABU": 2,
     "FAS": 2,
-    "FNGU": 2,
-    "SQQQ": 2,
-    "XLP": 2,
-    "XLV": 2,
+    "SPXU": 2,
+    "SOXS": 2,
+    "SCHP": 2,
     "TQQQ": 1,
     "SPXL": 1,
-    "LABU": 1,
+    "FNGU": 1,
+    "SQQQ": 1,
     "XLE": 1,
+    "XLP": 1,
+    "XLV": 1,
     "UPRO": 0,
     "SOXL": 0,
     "GLD": 0,
@@ -35,5 +35,5 @@
   "pc_level": "unknown",
   "fg_zone": "unknown",
   "last_vix": 17.350000381469727,
-  "last_updated": "2026-12-22T22:45:19.865271+00:00"
+  "last_updated": "2026-12-23T03:04:56.187839+00:00"
 }
