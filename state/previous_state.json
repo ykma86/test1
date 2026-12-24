@@ -5,26 +5,26 @@
   "momentum_top3": [
     "BIL",
     "SCHP",
-    "FNGU"
+    "LABU"
   ],
   "momentum_scores": {
-    "BIL": 6,
-    "SCHP": 5,
-    "FNGU": 4,
+    "BIL": 7,
+    "SCHP": 4,
     "LABU": 3,
-    "SPXU": 3,
-    "SOXS": 3,
-    "TLT": 3,
+    "FNGU": 3,
+    "XLV": 3,
     "TQQQ": 2,
+    "FAS": 2,
     "SQQQ": 2,
+    "SPXU": 2,
+    "SOXS": 2,
+    "TLT": 2,
     "XLP": 2,
-    "XLV": 2,
-    "FAS": 1,
+    "UPRO": 1,
+    "SPXL": 1,
+    "SOXL": 1,
     "XLE": 1,
     "233740.KS": 1,
-    "UPRO": 0,
-    "SPXL": 0,
-    "SOXL": 0,
     "GLD": 0,
     "122630.KS": 0
   },
@@ -34,6 +34,6 @@
   "fed_bs_trend": "contracting",
   "pc_level": "unknown",
   "fg_zone": "unknown",
-  "last_vix": 15.5600004196167,
-  "last_updated": "2026-12-24T12:09:09.617714+00:00"
+  "last_vix": 14.819999694824219,
+  "last_updated": "2026-12-24T19:23:26.913466+00:00"
 }
