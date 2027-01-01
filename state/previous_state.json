@@ -4,27 +4,27 @@
   "regime": "침체",
   "momentum_top3": [
     "BIL",
-    "233740.KS",
-    "TQQQ"
+    "XLE",
+    "FAS"
   ],
   "momentum_scores": {
-    "BIL": 2,
+    "BIL": 6,
+    "XLE": 4,
+    "FAS": 3,
+    "XLV": 3,
+    "TQQQ": 2,
+    "FNGU": 2,
+    "SQQQ": 2,
+    "SPXU": 2,
+    "TLT": 2,
+    "XLP": 2,
+    "SCHP": 2,
     "233740.KS": 2,
-    "TQQQ": 1,
+    "UPRO": 1,
+    "SPXL": 1,
+    "SOXL": 1,
     "LABU": 1,
-    "FAS": 1,
-    "FNGU": 1,
-    "SQQQ": 1,
-    "SPXU": 1,
-    "TLT": 1,
-    "XLE": 1,
-    "XLP": 1,
-    "XLV": 1,
-    "SCHP": 1,
-    "UPRO": 0,
-    "SPXL": 0,
-    "SOXL": 0,
-    "SOXS": 0,
+    "SOXS": 1,
     "GLD": 0,
     "122630.KS": 0
   },
@@ -35,5 +35,5 @@
   "pc_level": "unknown",
   "fg_zone": "unknown",
   "last_vix": 17.690000534057617,
-  "last_updated": "2027-01-01T02:27:27.726389+00:00"
+  "last_updated": "2027-01-01T03:35:27.498726+00:00"
 }
